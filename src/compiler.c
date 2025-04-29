@@ -4,6 +4,7 @@
 #include "common.h"
 #include "compiler.h"
 #include "scanner.h"
+#include "debug.h"
 
 typedef struct {
   Token current;
@@ -26,13 +27,13 @@ typedef enum {
   PREC_PRIMARY
 } Precedence;
 
+typedef void (*ParseFn)();
+
 typedef struct {
   ParseFn prefix;
   ParseFn infix;
   Precedence precedence;
 } ParseRule;
-
-typedef void (*ParseFn)();
 
 Parser parser;
 Chunk* compilingChunk;
