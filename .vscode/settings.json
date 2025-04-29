@@ -23,6 +23,9 @@
         "iterator": "c",
         "string": "c",
         "string_view": "c",
-        "unordered_map": "c"
+        "unordered_map": "c",
+        "__tuple": "c",
+        "variant": "c",
+        "compare": "c"
     }
 }
