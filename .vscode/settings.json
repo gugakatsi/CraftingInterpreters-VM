@@ -14,6 +14,15 @@
         "type_traits": "c",
         "vector": "c",
         "chrono": "c",
-        "cstddef": "c"
+        "cstddef": "c",
+        "__locale": "c",
+        "__string": "c",
+        "__hash_table": "c",
+        "__split_buffer": "c",
+        "array": "c",
+        "iterator": "c",
+        "string": "c",
+        "string_view": "c",
+        "unordered_map": "c"
     }
 }

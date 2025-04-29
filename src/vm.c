@@ -134,6 +134,7 @@ static InterpretResult run() {
           return INTERPRET_RUNTIME_ERROR;
         }
         break;    
+      }
       case OP_SUBTRACT: BINARY_OP(NUMBER_VAL, -); break;
       case OP_MULTIPLY: BINARY_OP(NUMBER_VAL, *); break;
       case OP_DIVIDE:   BINARY_OP(NUMBER_VAL, /); break;
