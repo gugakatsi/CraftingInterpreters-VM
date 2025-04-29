@@ -4,7 +4,11 @@
 
 #include "common.h"
 #include "chunk.h"
+
+#ifdef DEBUG_PRINT_CODE
 #include "debug.h"
+#endif
+
 #include "vm.h"
 
 static void repl() {
