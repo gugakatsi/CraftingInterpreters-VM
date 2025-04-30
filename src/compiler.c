@@ -231,6 +231,7 @@ static void declaration();
 static uint8_t identifierConstant(Token* name);
 static int resolveLocal(Compiler* compiler, Token* name);
 static void and_(bool canAssign);
+static uint8_t argumentList();
 
 static void binary(bool canAssign) {
   TokenType operatorType = parser.previous.type;
@@ -642,7 +643,7 @@ static void returnStatement() {
   if (current->type == TYPE_SCRIPT) {
     error("Can't return from top-level code.");
   }
-  
+
   if (match(TOKEN_SEMICOLON)) {
     emitReturn();
   } else {
