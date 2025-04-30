@@ -81,6 +81,8 @@ static InterpretResult run() {
 
 #define READ_BYTE() (*frame->ip++)
 
+#define READ_STRING() AS_STRING(READ_CONSTANT())
+
 #define READ_SHORT() \
     (frame->ip += 2, \
     (uint16_t)((frame->ip[-2] << 8) | frame->ip[-1]))
