@@ -204,6 +204,7 @@ static void statement();
 static void declaration();
 static uint8_t identifierConstant(Token* name);
 static int resolveLocal(Compiler* compiler, Token* name);
+static void and_(bool canAssign);
 
 static void binary(bool canAssign) {
   TokenType operatorType = parser.previous.type;
@@ -521,7 +522,7 @@ static void forStatement() {
     loopStart = incrementStart;
     patchJump(bodyJump);
   }
-  
+
   statement();
   emitLoop(loopStart);
 
