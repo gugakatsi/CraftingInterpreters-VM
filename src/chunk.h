@@ -7,6 +7,7 @@
 typedef enum {
   OP_CONSTANT,
   OP_LOOP,
+  OP_CALL,
   OP_RETURN,
   OP_NOT,
   OP_NEGATE,
