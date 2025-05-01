@@ -12,6 +12,7 @@ typedef enum {
   OP_CLOSE_UPVALUE,
   OP_RETURN,
   OP_CLASS,
+  OP_METHOD,
   OP_NOT,
   OP_NEGATE,
   OP_PRINT,
