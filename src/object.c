@@ -26,7 +26,7 @@ ObjClosure* newClosure(ObjFunction* function) {
   for (int i = 0; i < function->upvalueCount; i++) {
     upvalues[i] = NULL;
   }
-  
+
   ObjClosure* closure = ALLOCATE_OBJ(ObjClosure, OBJ_CLOSURE);
   closure->function = function;
   return closure;
@@ -92,6 +92,7 @@ ObjString* copyString(const char* chars, int length) {
 ObjUpvalue* newUpvalue(Value* slot) {
   ObjUpvalue* upvalue = ALLOCATE_OBJ(ObjUpvalue, OBJ_UPVALUE);
   upvalue->location = slot;
+  upvalue->next = NULL;
   return upvalue;
 }
 
