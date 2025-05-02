@@ -8,6 +8,7 @@ typedef enum {
   OP_CONSTANT,
   OP_LOOP,
   OP_CALL,
+  OP_SUPER_INVOKE,
   OP_INVOKE,
   OP_CLOSURE,
   OP_CLOSE_UPVALUE,
